@@ -408,7 +408,7 @@ export default function Home() {
             </p>
             <a
               className="text-link"
-              href="https://www.instagram.com/_.mkstudio_/"
+              href="https://www.instagram.com/mkstudioaesthetics/"
               target="_blank"
               rel="noreferrer"
             >
@@ -720,7 +720,7 @@ export default function Home() {
         <p>Certified medical aesthetics, made personal.</p>
         <div className="social-links" aria-label="Social links">
           <a
-            href="https://www.instagram.com/_.mkstudio_/"
+            href="https://www.instagram.com/mkstudioaesthetics/"
             target="_blank"
             rel="noreferrer"
           >
