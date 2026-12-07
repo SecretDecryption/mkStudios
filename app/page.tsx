@@ -430,6 +430,47 @@ export default function Home() {
           </aside>
         </section>
 
+        <section className="joy-profile" id="joy" aria-labelledby="joy-title">
+          <div className="joy-profile-inner">
+            <div className="joy-profile-heading">
+              <p className="eyebrow">The MK Studio team</p>
+              <h2 id="joy-title">Meet Joy.</h2>
+              <p className="joy-profile-role">Registered Practical Nurse (RPN)</p>
+            </div>
+
+            <figure className="joy-profile-portrait">
+              <img
+                src="/mk-studio/joy-barker.webp"
+                alt="Joy, registered practical nurse at MK Studio"
+                width="1200"
+                height="1806"
+                loading="lazy"
+              />
+            </figure>
+
+            <div className="joy-profile-bio">
+              <p>
+                Joy is a Registered Practical Nurse with 12 years of nursing
+                experience. She worked in wound care at Guelph General Hospital,
+                spent more than a decade providing bedside care in long-term care,
+                and has supported patients and families through community and
+                palliative care in the Guelph area for over five years.
+              </p>
+              <p>
+                Joy brings that same compassion and attention to detail to
+                aesthetics. She believes treatments should enhance the features
+                that make each person unique and help them feel confident in their
+                own skin.
+              </p>
+              <p className="joy-profile-personal">
+                Outside of work, Joy enjoys travelling and the arts. She&apos;s a
+                proud mother of two daughters and has been happily married for
+                26 years.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section
           className="studio-gallery"
           aria-labelledby="studio-gallery-title"
